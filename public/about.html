@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Bencanaku: Data Sources and Limits</title>
+  <meta name="description" content="What Bencanaku does for East Jakarta rain and flood readiness, where its data comes from, and what it cannot do.">
+  <meta name="theme-color" content="#0b3a53">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/assets/icons/icon-192.png">
+  <link rel="stylesheet" href="/assets/css/app.css">
+</head>
+<body>
+  <nav id="site-nav" class="site-nav" aria-label="Main"></nav>
+  <main>
+    <h1>About Bencanaku</h1>
+    <p class="disclaimer">Bencanaku is not an official early warning system. Missing or stale data never means ‘safe.’</p>
+    <div class="grid">
+      <section class="card wide">
+        <h2>Purpose</h2>
+        <p>Bencanaku helps people in East Jakarta prepare for extreme rain and flooding: check the rainfall forecast, find official information, and share a reminder with neighbours. It also shows weather and recent earthquakes.</p>
+      </section>
+
+      <section class="card">
+        <h2>Data sources</h2>
+        <ul>
+          <li><a href="https://open-meteo.com" rel="noopener">Open-Meteo</a>: weather and rainfall model forecasts (data under CC BY 4.0).</li>
+          <li><a href="https://data.bmkg.go.id" rel="noopener">BMKG open data</a>: earthquake feed.</li>
+          <li><a href="https://inatews.bmkg.go.id" rel="noopener">BMKG InaTEWS</a>: official earthquake and tsunami information.</li>
+          <li><a href="https://pantaubanjir.jakarta.go.id" rel="noopener">Pantau Banjir Jakarta</a>: official water level and flood monitoring.</li>
+          <li><a href="https://bpbd.jakarta.go.id" rel="noopener">BPBD DKI Jakarta</a>: disaster management agency.</li>
+        </ul>
+        <p>Weather and rainfall figures are not BMKG forecasts. These organisations do not endorse Bencanaku.</p>
+      </section>
+
+      <section class="card">
+        <h2>Current limits</h2>
+        <ul>
+          <li>Location is fixed to East Jakarta.</li>
+          <li>Water level is unavailable: there is no live feed yet.</li>
+          <li>No air quality, hotspot or volcano data.</li>
+          <li>No automatic push notifications and no service worker. Pages need a connection to open. A backup of the last data is kept in your browser.</li>
+          <li>Empty or delayed data never means there is no risk.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Manual updates</h2>
+        <p>Channel updates are posted by hand, so they can be late or missing. Do not rely on them for emergencies.</p>
+        <!-- TODO: replace REPLACE_WITH_CHANNEL_ID after creating the WhatsApp Channel, then remove "(coming soon)" -->
+        <a class="btn-wa" href="https://whatsapp.com/channel/REPLACE_WITH_CHANNEL_ID" target="_blank" rel="noopener">WhatsApp Channel (coming soon)</a>
+      </section>
+
+      <section class="card">
+        <h2>Project and contact</h2>
+        <p>Bencanaku is an independent project. No open-source license has been chosen yet.</p>
+        <!-- TODO: confirm the repository is public and the URL is correct -->
+        <p><a href="https://github.com/ibnufarras/bencanaku-v2" rel="noopener">Report a problem on GitHub</a></p>
+      </section>
+    </div>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script type="module">
+    import { renderNav, renderFooter } from '/assets/js/core.js';
+    renderNav('about');
+    renderFooter();
+  </script>
+</body>
+</html>
