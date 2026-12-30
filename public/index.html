@@ -1,17 +1,45 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Bencanaku v2 — API Test</title>
-  </head>
-  <body>
-    <h1>Bencanaku v2 is live</h1>
-    <ul>
-      <li><a href="/api/earthquakes">/api/earthquakes</a></li>
-      <li><a href="/api/weather">/api/weather</a></li>
-      <li><a href="/api/flood">/api/flood</a></li>
-      <li><a href="/api/health">/api/health</a></li>
-    </ul>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>East Jakarta Flood &amp; Rain Readiness | Bencanaku</title>
+  <meta name="description" content="Rainfall forecast for East Jakarta, current weather and the latest Indonesian earthquake from BMKG. Not an official warning service.">
+  <meta name="theme-color" content="#0b3a53">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/assets/css/app.css">
+</head>
+<body>
+  <nav id="site-nav" class="site-nav" aria-label="Main"></nav>
+  <main>
+    <noscript><p class="disclaimer">JavaScript is off, so no data can be shown. Check BMKG and Pantau Banjir Jakarta.</p></noscript>
+    <div class="grid">
+      <section id="flood-card" class="card wide" data-status="loading">
+        <h1>East Jakarta Flood &amp; Rain Readiness</h1>
+        <div id="flood-data" aria-live="polite"><p>Loading rainfall forecast…</p></div>
+
+        <h2>Water level: unavailable</h2>
+        <p>Bencanaku has no live water level feed. <a href="https://pantaubanjir.jakarta.go.id" rel="noopener">Check Pantau Banjir Jakarta</a>.</p>
+        <p class="disclaimer">This is a model rainfall forecast, not an official flood warning. Missing or delayed data never means there is no risk.</p>
+        <p><a id="share" class="btn-wa" rel="noopener" target="_blank"
+          href="https://wa.me/?text=Check%20Pantau%20Banjir%20Jakarta%3A%20https%3A%2F%2Fpantaubanjir.jakarta.go.id">Share to WhatsApp</a></p>
+        <a href="/flood">Flood &amp; Rain details and checklist</a>
+      </section>
+
+      <section id="weather-card" class="card" data-status="loading">
+        <h2>Weather Snapshot</h2>
+        <div id="weather-data" aria-live="polite"><p>Loading weather…</p></div>
+        <a href="/weather">Full weather forecast</a>
+      </section>
+
+      <section id="quake-card" class="card" data-status="loading">
+        <h2>Latest Earthquake</h2>
+        <div id="quake-data" aria-live="polite"><p>Loading earthquake data…</p></div>
+        <a href="/earthquakes">All recent earthquakes</a>
+      </section>
+    </div>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script type="module" src="/assets/js/home.js"></script>
+</body>
 </html>
