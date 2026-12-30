@@ -67,7 +67,7 @@ async function loadQuake() {
 
   const hasMap = Number.isFinite(quake.lat) && Number.isFinite(quake.lon);
   const map = hasMap
-    ? `<p><a href="https://www.openstreetmap.org/?mlat=${Number(quake.lat)}&mlon=${Number(quake.lon)}#map=7/${Number(quake.lat)}/${Number(quake.lon)}" target="_blank" rel="noopener">Open map</a></p>`
+    ? '<p class="disclaimer"><strong>BMKG text mentions tsunami potential for this event. Check the event time and current BMKG information.</strong></p>'
     : '';
   const alert = quake.tsunami === 'potential'
     ? '<p class="disclaimer"><strong>BMKG text mentions tsunami potential. Follow official instructions now.</strong></p>'
